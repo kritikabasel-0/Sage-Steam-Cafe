@@ -1,0 +1,1138 @@
+/*==============================
+MENU EXPERIENCE
+==============================*/
+
+body{
+    margin:0;
+    overflow:hidden;
+    background:#6b5342;
+    font-family:"Poppins",sans-serif;
+}
+
+.menu-book{
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle at center,#8d6b53 0%,#654837 55%,#4b3629 100%);
+}
+
+/*==============================
+BOOK
+==============================*/
+
+.book{
+    position:relative;
+    width:950px;
+    height:620px;
+
+    perspective:3500px;
+    transform-style:preserve-3d;
+
+    isolation:isolate;
+}
+
+/*==============================
+COVER
+==============================*/
+
+.cover{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:1000;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    transform-origin:left center;
+
+    transform-style:preserve-3d;
+
+    transition:1.5s cubic-bezier(.22,.61,.36,1);
+
+    background:
+    linear-gradient(145deg,#5c3928,#382217);
+
+    box-shadow:
+    0 45px 80px rgba(0,0,0,.45);
+
+}
+
+/* leather grain */
+
+.cover::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:22px;
+
+    top:0;
+
+    width:28px;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+        to right,
+        #2c1a14,
+        #4d3023,
+        #291712
+    );
+
+    box-shadow:
+    inset -3px 0 6px rgba(255,255,255,.08),
+    inset 3px 0 6px rgba(0,0,0,.4);
+
+}
+
+/* stitched border */
+
+.cover::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:20px;
+
+    border:2px solid rgba(214,180,112,.35);
+
+    border-radius:8px;
+
+}
+.cover-content{
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#dcc285;
+
+    text-align:center;
+
+}
+
+.gold-icon{
+
+    font-size:72px;
+
+    margin-bottom:35px;
+
+}
+
+.cover-content h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:58px;
+
+    margin-bottom:12px;
+
+    letter-spacing:1px;
+
+}
+
+.cover-content h3{
+
+    font-weight:400;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    font-size:15px;
+
+}
+
+.cover-content p{
+
+    margin-top:40px;
+
+    opacity:.75;
+
+    font-style:italic;
+
+}
+
+.divider{
+
+    width:150px;
+
+    height:2px;
+
+    background:#cda85d;
+
+    margin:30px 0;
+
+}
+
+
+
+
+/* Every sheet */
+
+
+.paper{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    transform-origin:left center;
+    transform-style:preserve-3d;
+
+    transition:transform 1.2s cubic-bezier(.65,.05,.36,1);
+
+    overflow:visible;
+
+    background:transparent;
+
+    will-change:transform;
+}
+
+.paper.flipped{
+    transform:rotateY(-180deg);
+}
+
+/* stack order */
+
+#paper1{
+    z-index:19;
+}
+
+#paper2{
+    z-index:18;
+}
+
+#paper3{
+    z-index:17;
+}
+
+#paper4{
+    z-index:16;
+}
+
+#paper5{
+    z-index:15;
+}
+.front,
+.back{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    transform-style:preserve-3d;
+
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+}
+
+.front{
+    transform:rotateY(0deg);
+}
+
+.back{
+    transform:rotateY(180deg);
+}
+.page{
+    position:absolute;
+    inset:0;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:60px;
+
+    background:#f7f1e7;
+
+    border-radius:0 12px 12px 0;
+
+    overflow:hidden;
+
+    box-shadow:
+        inset 0 0 25px rgba(0,0,0,.05);
+
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+
+    transform:translateZ(1px);
+}
+
+.page::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:.08;
+
+    background:
+
+    radial-gradient(circle,#b89d6d 1px,transparent 1px);
+
+    background-size:80px 80px;
+
+}
+
+/*==================================
+BOOK OPEN STATE
+==================================*/
+
+.book.open .cover{
+
+    transform:rotateY(-165deg);
+
+    box-shadow:
+    -30px 40px 80px rgba(0,0,0,.35);
+
+}
+.paper-stack{
+    position:absolute;
+    inset:0;
+
+    overflow:visible;
+
+    transform-style:preserve-3d;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 35px 70px rgba(0,0,0,.30);
+}
+.paper-stack::before{
+
+    content:"";
+
+    position:absolute;
+
+    right:-12px;
+
+    top:8px;
+
+    width:14px;
+
+    height:97%;
+
+
+
+
+    background:
+
+    repeating-linear-gradient(
+
+        to bottom,
+
+        #ece2d0 0px,
+
+        #ece2d0 3px,
+
+        #e1d2bc 4px
+
+    );
+
+}
+/*====================================
+FIRST PAPER
+====================================*/
+
+.menu-intro{
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:65px;
+
+}
+
+
+.page-header p{
+
+    text-transform:uppercase;
+
+    letter-spacing:5px;
+
+    font-size:12px;
+
+    color:#9b7d60;
+
+}
+
+.page-header h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:48px;
+
+    color:#473326;
+
+    margin:8px 0 45px;
+
+}
+
+.contents-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.contents-list li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:18px 0;
+
+    border-bottom:1px dashed rgba(0,0,0,.12);
+
+    font-size:18px;
+
+    color:#4b382b;
+
+    transition:.3s;
+
+}
+
+.contents-list li:hover{
+
+    padding-left:10px;
+
+    color:#6d8b68;
+
+}
+
+.page-number{
+
+    position:absolute;
+
+    top:35px;
+
+    right:45px;
+
+    font-family:"Playfair Display",serif;
+
+    color:#ab9474;
+
+}
+
+.bottom-note{
+
+    margin-top:auto;
+
+    font-style:italic;
+
+    color:#8f7d69;
+
+}
+
+.welcome-page{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:90px;
+
+    background:
+
+    linear-gradient(rgba(255,255,255,.25),rgba(255,255,255,.25)),
+    #f7f1e7;
+}
+
+.welcome-center h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:60px;
+
+    color:#4b3629;
+
+    margin-bottom:30px;
+}
+
+.welcome-center p{
+
+    font-size:18px;
+
+    line-height:2.1;
+
+    max-width:560px;
+
+    margin:auto;
+
+    color:#655446;
+}
+
+.signature{
+
+    margin-top:55px;
+
+    font-family:"Playfair Display",serif;
+
+    font-size:24px;
+
+    color:#a38358;
+
+    letter-spacing:2px;
+
+    font-style:italic;
+}
+/*==============================
+MENU EXPERIENCE
+==============================*/
+
+body{
+    margin:0;
+    overflow:hidden;
+    background:#6b5342;
+    font-family:"Poppins",sans-serif;
+}
+
+.menu-book{
+    width:100vw;
+    height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:
+    radial-gradient(circle at center,#8d6b53 0%,#654837 55%,#4b3629 100%);
+}
+
+/*==============================
+BOOK
+==============================*/
+
+.book{
+
+    position:relative;
+
+    width:950px;
+
+    height:620px;
+
+    perspective:3500px;
+
+    transform-style:preserve-3d;
+
+}
+
+/*==============================
+COVER
+==============================*/
+
+.cover{
+
+    position:absolute;
+
+    inset:0;
+
+    z-index:100;
+
+    border-radius:12px;
+
+    overflow:hidden;
+
+    transform-origin:left center;
+
+    transform-style:preserve-3d;
+
+    transition:1.5s cubic-bezier(.22,.61,.36,1);
+
+    background:
+    linear-gradient(145deg,#5c3928,#382217);
+
+    box-shadow:
+    0 45px 80px rgba(0,0,0,.45);
+
+}
+
+/* leather grain */
+
+.cover::before{
+
+    content:"";
+
+    position:absolute;
+
+    left:22px;
+
+    top:0;
+
+    width:28px;
+
+    height:100%;
+
+    background:
+
+    linear-gradient(
+        to right,
+        #2c1a14,
+        #4d3023,
+        #291712
+    );
+
+    box-shadow:
+    inset -3px 0 6px rgba(255,255,255,.08),
+    inset 3px 0 6px rgba(0,0,0,.4);
+
+}
+
+/* stitched border */
+
+.cover::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:20px;
+
+    border:2px solid rgba(214,180,112,.35);
+
+    border-radius:8px;
+
+}
+.cover-content{
+
+    height:100%;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:#dcc285;
+
+    text-align:center;
+
+}
+
+.gold-icon{
+
+    font-size:72px;
+
+    margin-bottom:35px;
+
+}
+
+.cover-content h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:58px;
+
+    margin-bottom:12px;
+
+    letter-spacing:1px;
+
+}
+
+.cover-content h3{
+
+    font-weight:400;
+
+    letter-spacing:8px;
+
+    text-transform:uppercase;
+
+    font-size:15px;
+
+}
+
+.cover-content p{
+
+    margin-top:40px;
+
+    opacity:.75;
+
+    font-style:italic;
+
+}
+
+.divider{
+
+    width:150px;
+
+    height:2px;
+
+    background:#cda85d;
+
+    margin:30px 0;
+
+}
+
+
+
+
+/* Every sheet */
+
+
+.paper{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    transform-origin:left center;
+    transform-style:preserve-3d;
+
+    transition:transform 1.2s cubic-bezier(.65,.05,.36,1);
+
+    overflow:visible;
+
+    background:transparent;
+
+    will-change:transform;
+}
+
+.paper.flipped{
+    transform:rotateY(-180deg);
+}
+
+/* stack order */
+
+#paper1{z-index:80;}
+#paper2{z-index:79;}
+#paper3{z-index:78;}
+#paper4{z-index:77;}
+#paper5{z-index:76;}
+#paper6{z-index:75;}
+#paper7{z-index:74;}
+#paper8{z-index:73;}
+.front,
+.back{
+    position:absolute;
+    inset:0;
+
+    width:100%;
+    height:100%;
+
+    transform-style:preserve-3d;
+
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+}
+
+.front{
+    transform:rotateY(0deg);
+}
+
+.back{
+    transform:rotateY(180deg);
+}
+.page{
+    position:absolute;
+    inset:0;
+height:100%;
+    display:flex;
+    flex-direction:column;
+
+    padding:60px;
+
+    background:
+linear-gradient(rgba(255,255,255,.15),rgba(255,255,255,.15)),
+#f4ecdf;
+
+    border-radius:0 12px 12px 0;
+
+    overflow:hidden;
+
+    box-shadow:
+        inset 0 0 25px rgba(0,0,0,.05);
+
+    backface-visibility:hidden;
+    -webkit-backface-visibility:hidden;
+
+    transform:translateZ(1px);
+}
+
+.page::before{
+
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    opacity:.08;
+
+    background:
+
+    radial-gradient(circle,#b89d6d 1px,transparent 1px);
+
+    background-size:80px 80px;
+
+}
+.page::after{
+
+    content:"";
+
+    position:absolute;
+
+    inset:18px;
+
+    border:1px solid rgba(170,135,90,.18);
+
+    pointer-events:none;
+}
+
+/*==================================
+BOOK OPEN STATE
+==================================*/
+
+.book.open .cover{
+
+    transform:rotateY(-165deg);
+
+    box-shadow:
+    -30px 40px 80px rgba(0,0,0,.35);
+
+}
+.paper-stack{
+    position:absolute;
+    inset:0;
+
+    overflow:visible;
+
+    transform-style:preserve-3d;
+
+    border-radius:12px;
+
+    box-shadow:
+        0 35px 70px rgba(0,0,0,.30);
+}
+.paper-stack::before{
+
+    content:"";
+
+    position:absolute;
+
+    right:-12px;
+
+    top:8px;
+
+    width:14px;
+
+    height:97%;
+
+
+
+
+    background:
+
+    repeating-linear-gradient(
+
+        to bottom,
+
+        #ece2d0 0px,
+
+        #ece2d0 3px,
+
+        #e1d2bc 4px
+
+    );
+
+}
+/*====================================
+FIRST PAPER
+====================================*/
+
+.menu-intro{
+
+    display:flex;
+
+    flex-direction:column;
+
+    padding:65px;
+
+}
+
+
+.page-header p{
+
+    text-transform:uppercase;
+
+    letter-spacing:5px;
+
+    font-size:12px;
+
+    color:#9b7d60;
+
+}
+
+.page-header h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:48px;
+
+    color:#473326;
+
+    margin:8px 0 45px;
+
+}
+
+.contents-list{
+
+    list-style:none;
+
+    padding:0;
+
+    margin:0;
+
+}
+
+.contents-list li{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    padding:18px 0;
+
+    border-bottom:1px dashed rgba(0,0,0,.12);
+
+    font-size:18px;
+
+    color:#4b382b;
+
+    transition:.3s;
+
+}
+
+.contents-list li:hover{
+
+    padding-left:10px;
+
+    color:#6d8b68;
+
+}
+
+.page-number{
+
+    position:absolute;
+
+    top:35px;
+
+    right:45px;
+
+    font-family:"Playfair Display",serif;
+
+    color:#ab9474;
+
+}
+
+.bottom-note{
+
+    margin-top:auto;
+
+    font-style:italic;
+
+    color:#8f7d69;
+
+}
+
+.welcome-page{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    padding:70px;
+
+}
+
+.welcome-center h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:52px;
+
+    margin-bottom:25px;
+
+    color:#4d382c;
+
+}
+
+.welcome-center p{
+
+    line-height:2;
+
+    color:#67584b;
+
+}
+
+.signature{
+
+    margin-top:50px;
+
+    font-family:"Playfair Display",serif;
+
+    color:#9c8266;
+
+    font-style:italic;
+
+}
+.book:not(.open) .cover{
+    z-index:1000;
+}
+
+.book.open .cover{
+    z-index:1;
+}
+
+.paper-stack{
+    z-index:50;
+}
+/*==================================
+MENU PAGE DESIGN
+==================================*/
+
+.menu-page{
+
+    justify-content:flex-start;
+
+    padding:65px 70px;
+
+    position:relative;
+}
+
+.menu-label{
+
+    font-size:12px;
+
+    letter-spacing:6px;
+
+    text-transform:uppercase;
+
+    color:#9b7d60;
+
+    margin-bottom:12px;
+}
+
+.menu-page h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:48px;
+
+    color:#433026;
+
+    margin-bottom:45px;
+
+    position:relative;
+}
+
+.menu-page h2::after{
+
+    content:"";
+
+    display:block;
+
+    width:80px;
+
+    height:2px;
+
+    background:#cba56a;
+
+    margin-top:15px;
+}
+
+.menu-items{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:22px;
+
+    margin-top:15px;
+}
+
+.menu-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding-bottom:12px;
+
+    border-bottom:1px dashed rgba(70,50,35,.15);
+
+    transition:.3s;
+}
+
+.menu-item:hover{
+
+    transform:translateX(8px);
+
+    color:#7b5b40;
+}
+
+.menu-item span:first-child{
+
+    font-size:19px;
+
+    font-weight:500;
+
+    color:#443327;
+}
+
+.menu-item span:last-child{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:22px;
+
+    color:#a37a3d;
+}
+/*==================================
+STICKY NAVBAR
+==================================*/
+
+
+
