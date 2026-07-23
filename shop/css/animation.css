@@ -1,0 +1,1807 @@
+
+
+:root{
+
+--sage:#AFC8A4;
+--sage-dark:#6F8A6A;
+--forest:#355C4B;
+
+--cream:#FAF8F5;
+
+--latte:#DCC7B4;
+
+--coffee:#6D4C41;
+
+--white:#ffffff;
+
+--dark:#29332C;
+
+--gray:#727272;
+
+
+
+--shadow:
+
+0 15px 35px rgba(0,0,0,.08);
+
+
+
+--glass:
+
+rgba(255,255,255,.45);
+
+
+
+--radius:28px;
+
+
+
+--transition:.35s ease;
+
+}
+*{
+
+margin:0;
+
+padding: 0;
+
+box-sizing:border-box;
+
+}
+
+html{
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+font-family:'Poppins',sans-serif;
+
+background:var(--cream);
+
+color:var(--dark);
+
+overflow-x:hidden;
+
+}
+.blob{
+
+position:fixed;
+
+border-radius:50%;
+
+filter:blur(110px);
+
+z-index:-1;
+
+animation:blobFloat 10s ease-in-out infinite alternate;
+
+}
+
+.blob1{
+
+width:420px;
+
+height:420px;
+
+background:#c6dfbc;
+
+top:-140px;
+
+left:-120px;
+
+}
+
+.blob2{
+
+width:450px;
+
+height:450px;
+
+background:#eadbc8;
+
+right:-150px;
+
+bottom:-130px;
+
+}
+.navbar{
+
+position:absolute;
+
+top:20px;
+
+left:50%;
+
+transform:translateX(-50%);
+
+width:92%;
+
+padding:18px 35px;
+
+border-radius:22px;
+
+background:rgba(255,255,255,.55);
+
+backdrop-filter:blur(18px);
+
+box-shadow:var(--shadow);
+
+z-index:999;
+
+}
+.nav-container{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+.logo{
+
+font-size:30px;
+
+font-family:'Playfair Display',serif;
+
+text-decoration:none;
+
+font-weight:700;
+
+color:var(--forest);
+
+}
+.nav-links{
+
+display:flex;
+
+gap:40px;
+
+list-style:none;
+
+margin:0;
+
+}
+
+.nav-links a{
+
+text-decoration:none;
+
+font-weight:500;
+
+color:var(--dark);
+
+transition:var(--transition);
+
+position:relative;
+
+}
+.nav-links a::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+bottom:-8px;
+
+width:0;
+
+height:2px;
+
+background:var(--forest);
+
+transition:.4s;
+
+}
+
+.nav-links a:hover::after{
+
+width:100%;
+
+}
+.nav-icons{
+
+display:flex;
+
+gap:20px;
+
+font-size:20px;
+
+color:var(--forest);
+
+cursor:pointer;
+
+}
+/* =====================================================
+   RESERVATION HERO
+===================================================== */
+
+.reservation-hero{
+
+    position:relative;
+
+    height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(20,14,10,.45),
+        rgba(20,14,10,.75)
+    ),
+    url("../assets/img/reservation/hero.jpg")
+    center/cover no-repeat;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    overflow:hidden;
+}
+
+
+.reservation-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    radial-gradient(
+        circle,
+        transparent,
+        rgba(0,0,0,.45)
+    );
+
+}
+
+
+.reservation-hero-content{
+
+    position:relative;
+
+    z-index:2;
+
+    color:white;
+
+    max-width:850px;
+
+    animation:fadeUp 1.2s ease;
+
+}
+
+
+.reservation-tag{
+
+    display:inline-block;
+
+    letter-spacing:5px;
+
+    font-size:.85rem;
+
+    color:#d8b27c;
+
+    margin-bottom:25px;
+
+}
+
+
+.reservation-hero h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:5.5rem;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+
+.reservation-hero p{
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+    opacity:.9;
+
+}
+/* =====================================================
+   EXPERIENCE SECTION
+===================================================== */
+
+
+.experience-section{
+
+    background:#f7f1e8;
+
+    padding:130px 6%;
+
+}
+
+
+.experience-heading{
+
+    text-align:center;
+
+    max-width:800px;
+
+    margin:auto;
+
+    margin-bottom:80px;
+
+}
+
+
+.experience-heading span,
+.section-title span{
+
+    color:#b58a57;
+
+    letter-spacing:4px;
+
+    font-size:.8rem;
+
+    text-transform:uppercase;
+
+}
+
+
+.experience-heading h2,
+.section-title h2{
+
+    font-family:"Playfair Display",serif;
+
+    color:#3b2920;
+
+    font-size:3.5rem;
+
+    margin:20px 0;
+
+}
+
+
+.experience-heading p,
+.section-title p{
+
+    color:#77685b;
+
+    line-height:2;
+
+}
+/* =====================================================
+   EXPERIENCE CARDS
+===================================================== */
+
+
+.experience-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:45px;
+
+}
+
+
+
+.experience-card{
+
+    height:600px;
+
+    border-radius:35px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    background-size:cover;
+
+    background-position:center;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    cursor:pointer;
+
+    transition:.6s;
+
+}
+
+
+.experience-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:
+    0 30px 60px rgba(0,0,0,.25);
+
+}
+.morning{
+
+background-image:url("../assets/img/reservation/morning.jpg");
+
+}
+
+
+.afternoon{
+
+background-image:url("../assets/img/reservation/afternoon.jpg");
+
+}
+
+
+.evening{
+
+background-image:url("../assets/img/reservation/evening.jpg");
+
+}
+.experience-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+
+    background:
+    linear-gradient(
+    transparent,
+    rgba(0,0,0,.75)
+    );
+
+
+
+    transition:.5s;
+
+}
+
+
+.experience-card:hover 
+.experience-overlay{
+
+
+    background:
+    linear-gradient(
+    transparent,
+    rgba(0,0,0,.9)
+    );
+
+
+}
+.experience-content{
+
+    position:relative;
+
+    z-index:2;
+
+    color:white;
+
+    padding:55px;
+
+    max-width:600px;
+
+    transform:translateY(35px);
+
+    transition:.5s;
+
+}
+
+
+
+.experience-card:hover 
+.experience-content{
+
+    transform:translateY(0);
+
+}
+
+
+
+.experience-content h3{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:3rem;
+
+    margin-bottom:20px;
+
+}
+
+
+
+.experience-content p{
+
+    line-height:1.9;
+
+    font-size:1.05rem;
+
+    margin-bottom:35px;
+
+    opacity:.9;
+
+}
+.experience-btn{
+
+    border:none;
+
+    padding:15px 35px;
+
+    border-radius:50px;
+
+    background:#c39a6b;
+
+    color:white;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.35s;
+
+}
+
+
+.experience-btn:hover{
+
+    background:#fff;
+
+    color:#3b2920;
+
+}
+.table-selection,
+.reservation-details{
+
+    padding:130px 8%;
+
+    background:#fffdf9;
+
+    text-align:center;
+
+}
+
+
+
+.reservation-details{
+
+    background:#f3eadf;
+
+}
+/* =====================================================
+   COFFEE BANNER
+===================================================== */
+
+
+.coffee-banner{
+
+    height:550px;
+
+    background:
+    linear-gradient(
+    rgba(20,12,8,.55),
+    rgba(20,12,8,.75)
+    ),
+    url("../assets/img/reservation/coffee-banner.jpg")
+    center/cover;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+
+.coffee-banner h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:4rem;
+
+    max-width:800px;
+
+}
+
+
+.coffee-banner p{
+
+    margin-top:20px;
+
+    font-size:1.2rem;
+
+}
+@media(max-width:768px){
+
+
+.reservation-hero h1{
+
+font-size:3.2rem;
+
+}
+
+
+.experience-card{
+
+height:500px;
+
+}
+
+
+.experience-content{
+
+padding:35px;
+
+}
+
+
+.experience-content h3{
+
+font-size:2.2rem;
+
+}
+
+
+.experience-heading h2,
+.section-title h2{
+
+font-size:2.5rem;
+
+}
+
+
+}
+/* =====================================================
+   CHOOSE YOUR CORNER
+===================================================== */
+
+
+.corner-container{
+
+    max-width:1200px;
+
+    margin:80px auto;
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+
+
+.corner-card{
+
+    background:#fffdf9;
+
+    border-radius:35px;
+
+    overflow:hidden;
+
+    cursor:pointer;
+
+    box-shadow:
+    0 20px 45px rgba(0,0,0,.12);
+
+    transition:.5s;
+
+}
+
+
+
+.corner-card:hover{
+
+    transform:translateY(-15px);
+
+    box-shadow:
+    0 35px 70px rgba(0,0,0,.2);
+
+}
+
+
+
+
+
+.corner-image{
+
+    height:300px;
+
+    background-size:cover;
+
+    background-position:center;
+
+    transition:.6s;
+
+}
+
+
+
+.corner-card:hover .corner-image{
+
+    transform:scale(1.08);
+
+}
+
+
+
+.window-image{
+
+background-image:
+url("../assets/img/reservation/window.jpg");
+
+}
+
+
+.garden-image{
+
+background-image:
+url("../assets/img/reservation/garden.jpg");
+
+}
+
+
+.bar-image{
+
+background-image:
+url("../assets/img/reservation/barista.jpg");
+
+}
+
+
+
+.corner-content{
+
+    padding:35px;
+
+}
+
+
+
+.corner-content h3{
+
+    font-family:"Playfair Display",serif;
+
+    color:#3b2920;
+
+    font-size:1.8rem;
+
+}
+
+
+
+.corner-content p{
+
+    color:#746558;
+
+    line-height:1.8;
+
+}
+
+
+
+.corner-content span{
+
+    display:block;
+
+    margin:25px 0;
+
+    color:#b58a57;
+
+    font-style:italic;
+
+}
+
+
+
+.corner-btn{
+
+    border:none;
+
+    background:#b58a57;
+
+    color:white;
+
+    padding:14px 25px;
+
+    border-radius:50px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+
+
+.corner-btn:hover{
+
+    background:#3b2920;
+
+}
+
+
+
+
+.corner-card.selected{
+
+    border:3px solid #b58a57;
+
+    transform:translateY(-15px);
+
+}
+.moment-preview{
+
+
+max-width:500px;
+
+margin:80px auto 0;
+
+padding:40px;
+
+background:#fff;
+
+border-radius:30px;
+
+
+box-shadow:
+
+0 20px 40px rgba(0,0,0,.1);
+
+
+}
+
+
+.moment-preview h3{
+
+font-family:"Playfair Display",serif;
+
+text-align:center;
+
+font-size:2rem;
+
+margin-bottom:35px;
+
+}
+
+
+
+.preview-line{
+
+display:flex;
+
+justify-content:space-between;
+
+padding:18px 0;
+
+border-bottom:1px solid #eee;
+
+color:#5e4c3d;
+
+}
+
+
+
+.preview-line strong{
+
+color:#b58a57;
+
+}
+.experience-card.selected{
+
+    border:3px solid #c39a6b;
+
+    transform:translateY(-15px);
+
+    box-shadow:
+    0 35px 70px rgba(0,0,0,.3);
+
+}
+
+/* =====================================================
+   SUCCESS MODAL
+===================================================== */
+
+
+.reservation-modal{
+
+
+position:fixed;
+
+inset:0;
+
+background:
+
+rgba(20,14,10,.75);
+
+
+backdrop-filter:blur(10px);
+
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+
+opacity:0;
+
+visibility:hidden;
+
+
+transition:.5s;
+
+
+z-index:9999;
+
+
+}
+
+
+
+.reservation-modal.show{
+
+
+opacity:1;
+
+visibility:visible;
+
+
+}
+
+
+
+
+
+.modal-content{
+
+
+width:90%;
+
+max-width:1000px;
+
+
+background:#fffaf3;
+
+
+padding:150px;
+
+
+border-radius:40px;
+
+
+text-align:center;
+padding-top:90px;
+
+box-shadow:
+
+0 40px 90px rgba(0,0,0,.35);
+
+
+transform:translateY(40px) scale(.95);
+
+
+transition:.5s;
+
+
+}
+
+
+
+
+
+.reservation-modal.show 
+.modal-content{
+
+
+transform:
+
+translateY(0)
+
+scale(1);
+
+
+}
+
+
+
+
+
+
+
+
+
+.modal-content h2{
+
+
+font-family:"Playfair Display",serif;
+
+
+font-size:2.5rem;
+
+
+color:#3b2920;
+
+
+margin:25px 0;
+
+
+}
+
+
+
+
+
+.modal-message{
+
+
+color:#77685b;
+
+
+line-height:1.8;
+
+
+}
+
+
+
+
+.reservation-summary{
+
+
+background:#f6eee2;
+
+
+padding:25px;
+
+
+border-radius:25px;
+
+
+margin:35px 0;
+
+
+}
+
+
+
+
+
+.reservation-summary div{
+
+
+display:flex;
+
+
+justify-content:space-between;
+
+
+padding:15px 0;
+
+
+border-bottom:1px solid rgba(0,0,0,.08);
+
+
+}
+
+
+
+.reservation-summary div:last-child{
+
+
+border-bottom:none;
+
+
+}
+
+
+
+
+.reservation-summary span{
+
+
+color:#685446;
+
+
+}
+
+
+
+.reservation-summary strong{
+
+
+color:#b58a57;
+
+
+}
+
+
+
+
+.modal-button{
+
+
+display:inline-block;
+
+
+padding:16px 40px;
+
+
+background:#3b2920;
+
+
+color:white;
+
+
+border-radius:50px;
+
+
+text-decoration:none;
+
+
+transition:.35s;
+
+
+}
+
+
+
+.modal-button:hover{
+
+
+background:#b58a57;
+
+
+color:white;
+
+
+}
+
+
+
+
+
+@keyframes coffeeFloat{
+
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+
+}
+/* =====================================================
+   SCROLL REVEAL
+===================================================== */
+
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+    opacity .8s ease,
+    transform .8s ease;
+
+}
+
+
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+
+}
+@media(max-width:768px){
+
+
+.corner-container{
+
+grid-template-columns:1fr;
+
+padding:0 10px;
+
+}
+
+
+.corner-card{
+
+border-radius:25px;
+
+}
+
+
+
+.corner-image{
+
+height:230px;
+
+}
+
+
+.corner-content{
+
+padding:25px;
+
+}
+
+
+.corner-content h3{
+
+font-size:1.5rem;
+
+}
+
+
+.experience-card{
+
+height:480px;
+
+}
+
+
+
+}
+/* =====================================================
+   arrow
+===================================================== */
+.continue-btn{
+
+display:inline-block;
+
+margin-top:60px;
+
+padding:16px 40px;
+
+background:#3b2920;
+
+color:white;
+
+border-radius:50px;
+
+text-decoration:none;
+
+transition:.35s;
+
+}
+
+
+
+.continue-btn:hover{
+
+background:#b58a57;
+
+transform:translateY(-5px);
+
+}
+/* =====================================================
+   CONTACT PAGE
+===================================================== */
+
+
+.contact-intro{
+
+    padding:150px 10% 100px;
+
+    background:#f7f1e7;
+
+    text-align:center;
+
+}
+
+
+
+.contact-intro-content{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+
+
+.contact-intro span,
+.section-label{
+
+    color:#b58a57;
+
+    letter-spacing:5px;
+
+    font-size:.8rem;
+
+}
+
+
+
+.contact-intro h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:4rem;
+
+    color:#3b2920;
+
+    margin:25px 0;
+
+}
+
+
+
+.contact-intro p{
+
+    color:#77685b;
+
+    line-height:2;
+
+    font-size:1.1rem;
+
+}
+
+
+
+
+
+/* =====================================================
+   RESERVATION FORM
+===================================================== */
+
+
+.reservation-details{
+
+    padding:130px 8%;
+
+    background:#f3eadf;
+
+}
+
+
+
+.reservation-card{
+
+
+max-width:650px;
+
+margin:70px auto 0;
+
+background:#fffdf9;
+
+padding:50px;
+
+border-radius:35px;
+
+
+box-shadow:
+
+0 25px 60px rgba(0,0,0,.12);
+
+
+}
+
+
+
+.form-group{
+
+margin-bottom:30px;
+
+text-align:left;
+
+}
+
+
+
+.form-group label{
+
+
+display:block;
+
+margin-bottom:12px;
+
+color:#4a382b;
+
+font-weight:600;
+
+
+}
+
+
+
+.form-group input,
+.form-group select{
+
+
+width:100%;
+
+padding:16px 20px;
+
+border-radius:15px;
+
+border:1px solid #ddd;
+
+background:white;
+
+font-family:Poppins;
+
+
+}
+
+
+
+.guest-selector{
+
+
+display:flex;
+
+align-items:center;
+
+gap:30px;
+
+
+}
+
+
+
+.guest-selector button{
+
+
+width:45px;
+
+height:45px;
+
+border-radius:50%;
+
+border:none;
+
+background:#b58a57;
+
+color:white;
+
+font-size:1.5rem;
+
+cursor:pointer;
+
+
+}
+
+
+
+#guest-count{
+
+font-size:1.5rem;
+
+font-weight:600;
+
+color:#3b2920;
+
+}
+
+
+
+.confirm-reservation{
+
+
+width:100%;
+
+padding:18px;
+
+border:none;
+
+border-radius:50px;
+
+background:#3b2920;
+
+color:white;
+
+font-size:1rem;
+
+cursor:pointer;
+
+transition:.35s;
+
+
+}
+
+
+
+.confirm-reservation:hover{
+
+
+background:#b58a57;
+
+
+}
+/*====================================
+PREMIUM FOOTER
+====================================*/
+
+.premium-footer{
+
+margin-top:120px;
+
+padding:90px 0 30px;
+
+background:#496853;
+
+color:white;
+
+position:relative;
+
+overflow:hidden;
+
+}
+.premium-footer-about{
+
+margin-top:0px;
+
+padding:90px 0 30px;
+
+background:#496853;
+
+color:white;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.premium-footer::before{
+
+content:"";
+
+position:absolute;
+
+top:-150px;
+
+left:-150px;
+
+width:350px;
+
+height:350px;
+
+background:rgba(255,255,255,.05);
+
+border-radius:50%;
+
+}
+
+.footer-top{
+
+display:grid;
+
+grid-template-columns:2fr 1fr 1fr 1fr;
+
+gap:50px;
+
+padding-bottom:70px;
+
+border-bottom:1px solid rgba(255,255,255,.12);
+
+}
+
+.footer-brand h2{
+
+font-family:'Playfair Display',serif;
+
+font-size:38px;
+
+margin-bottom:18px;
+
+}
+
+.footer-brand p{
+
+opacity:.85;
+
+line-height:1.8;
+
+max-width:320px;
+
+}
+
+.footer-top h4{
+
+margin-bottom:20px;
+
+font-size:20px;
+
+}
+
+.footer-top ul{
+
+padding:0;
+
+list-style:none;
+
+}
+
+.footer-top li{
+
+margin-bottom:14px;
+
+}
+
+.footer-top a{
+
+color:white;
+
+text-decoration:none;
+
+transition:.35s;
+
+}
+
+.footer-top a:hover{
+
+padding-left:6px;
+
+opacity:.8;
+
+}
+
+.footer-social{
+
+display:flex;
+
+gap:18px;
+
+margin-top:25px;
+
+}
+
+.footer-social a{
+
+width:50px;
+
+height:50px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+border-radius:50%;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(15px);
+
+font-size:22px;
+
+transition:.35s;
+
+}
+
+.footer-social a:hover{
+
+transform:translateY(-6px);
+
+background:white;
+
+color:#496853;
+
+}
+
+
+
+.footer-bottom{
+
+text-align:center;
+
+padding-top:35px;
+
+opacity:.75;
+
+}
+
+@media(max-width:900px){
+
+.footer-top{
+
+grid-template-columns:1fr 1fr;
+
+}
+
+}
+
+@media(max-width:650px){
+
+.footer-top{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.footer-brand p{
+
+margin:auto;
+
+}
+
+.footer-social{
+
+justify-content:center;
+
+}
+
+.footer-newsletter input{
+
+width:100%;
+
+}
+
+}
+.hidden{
+
+opacity:0;
+
+transform:translateY(70px);
+
+transition:.8s;
+
+}
+
+.show{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+.experience-selected{
+
+    margin-top:60px;
+
+    text-align:center;
+
+    font-size:1.2rem;
+
+    color:#5b4738;
+
+}
+
+
+.experience-selected span{
+
+    color:#b58a57;
+
+    font-weight:700;
+
+}

@@ -215,3 +215,169 @@ window.addEventListener("scroll", () => {
     menuBook.classList.remove("open");
   }
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  // =====================================
+  // CHOOSE CORNER
+  // =====================================
+
+  const corners = document.querySelectorAll(".corner-card");
+
+  const chosenCornerDisplay = document.querySelector(".chosen-corner");
+
+  let chosenCornerValue = "Not selected";
+
+  corners.forEach((corner) => {
+    const button = corner.querySelector(".corner-btn");
+
+    button.addEventListener("click", (e) => {
+      e.stopPropagation();
+
+      corners.forEach((item) => {
+        item.classList.remove("selected");
+      });
+
+      corner.classList.add("selected");
+
+      chosenCornerValue = corner.dataset.corner;
+
+      if (chosenCornerDisplay) {
+        chosenCornerDisplay.textContent = chosenCornerValue;
+      }
+    });
+  });
+
+  // =====================================
+  // EXPERIENCE
+  // =====================================
+
+  const experiences = document.querySelectorAll(".experience-card");
+
+  const selectedExperience = document.querySelector(
+    ".experience-selected span",
+  );
+
+  let chosenExperience = "Not selected";
+
+  experiences.forEach((card) => {
+    const button = card.querySelector(".experience-btn");
+
+    button.addEventListener("click", (e) => {
+      e.stopPropagation();
+
+      experiences.forEach((item) => {
+        item.classList.remove("selected");
+      });
+
+      card.classList.add("selected");
+
+      chosenExperience = card.dataset.experience;
+
+      selectedExperience.textContent = chosenExperience;
+    });
+  });
+
+  // =====================================
+  // GUEST COUNTER
+  // =====================================
+
+  let guests = 2;
+
+  const guestDisplay = document.querySelector("#guest-count");
+
+  const plus = document.querySelector("#plus");
+
+  const minus = document.querySelector("#minus");
+
+  plus?.addEventListener("click", () => {
+    if (guests < 10) {
+      guests++;
+
+      guestDisplay.textContent = guests;
+    }
+  });
+
+  minus?.addEventListener("click", () => {
+    if (guests > 1) {
+      guests--;
+
+      guestDisplay.textContent = guests;
+    }
+  });
+
+  // =====================================
+  // RESERVATION
+  // =====================================
+
+  const reserveButton = document.querySelector(".confirm-reservation");
+
+  reserveButton?.addEventListener("click", () => {
+    const name = document.querySelector("#guest-name").value.trim();
+
+    const email = document.querySelector("#guest-email").value.trim();
+
+    const date = document.querySelector("#visit-date").value;
+
+    if (
+      chosenExperience === "Not selected" ||
+      chosenCornerValue === "Not selected" ||
+      name === "" ||
+      email === "" ||
+      date === ""
+    ) {
+      alert(
+        "Please complete every required field before confirming your reservation.",
+      );
+
+      return;
+    }
+
+    document.querySelector(".summary-name").textContent = name;
+
+    document.querySelector(".summary-experience").textContent =
+      chosenExperience;
+
+    document.querySelector(".summary-corner").textContent = chosenCornerValue;
+
+    document.querySelector(".summary-guests").textContent = guests + " Guests";
+
+    document.querySelector(".summary-date").textContent = date;
+
+    document.querySelector(".summary-time").textContent =
+      document.querySelector("#visit-time").value;
+
+    document.querySelector(".reservation-modal").classList.add("show");
+  });
+
+  // =====================================
+  // CLOSE MODAL
+  // =====================================
+
+  const modal = document.querySelector(".reservation-modal");
+
+  modal?.addEventListener("click", (e) => {
+    if (e.target === modal) {
+      modal.classList.remove("show");
+    }
+  });
+
+  // =====================================
+  // SCROLL REVEAL
+  // =====================================
+
+  const reveals = document.querySelectorAll(".reveal");
+
+  function revealOnScroll() {
+    reveals.forEach((element) => {
+      const position = element.getBoundingClientRect().top;
+
+      if (position < window.innerHeight - 120) {
+        element.classList.add("active");
+      }
+    });
+  }
+
+  window.addEventListener("scroll", revealOnScroll);
+
+  revealOnScroll();
+});

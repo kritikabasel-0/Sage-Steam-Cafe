@@ -1,0 +1,665 @@
+body{
+
+margin:0;
+
+overflow:hidden;
+
+background:#5b4636;
+
+font-family:Poppins,sans-serif;
+
+}
+
+.menu-category{
+
+letter-spacing:4px;
+
+font-size:13px;
+
+text-transform:uppercase;
+
+color:#8a735d;
+
+margin-bottom:18px;
+
+}
+.menu-illustration{
+
+font-size:75px;
+
+margin-bottom:25px;
+
+opacity:.9;
+
+}
+.menu-description{
+
+max-width:340px;
+
+line-height:2;
+
+font-size:17px;
+
+color:#5e5146;
+
+}
+.menu-price{
+
+margin-top:35px;
+
+font-size:38px;
+
+font-family:"Playfair Display",serif;
+
+color:#6f8d68;
+
+}
+.menu-experience{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+.table-scene{
+
+width:100%;
+
+height:100%;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+radial-gradient(circle at center,#7b5d48,#4e382b);
+
+}
+
+.book-container{
+
+perspective:2500px;
+
+}
+
+.book{
+
+position:relative;
+
+width:1000px;
+
+height:650px;
+
+transform-style:preserve-3d;
+
+}
+
+
+.book::before{
+
+content:"";
+
+position:absolute;
+
+right:-12px;
+
+top:12px;
+
+width:18px;
+
+height:96%;
+
+background:#efe7d8;
+
+border-radius:0 8px 8px 0;
+
+box-shadow:
+
+inset -3px 0 6px rgba(0,0,0,.15);
+
+}
+
+.book-pages{
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+display:flex;
+
+background:#f7f2ea;
+
+box-shadow:
+
+0 35px 80px rgba(0,0,0,.35);
+
+border-radius:8px;
+
+overflow:hidden;
+
+}
+
+.page{
+
+width:50%;
+
+padding:70px;
+
+position:relative;
+
+}
+
+.left-page{
+
+background:#f6efe4;
+
+border-right:1px solid rgba(0,0,0,.08);
+
+}
+
+.right-page{
+
+background:#fffaf2;
+
+}
+
+.menu-nav{
+
+list-style:none;
+
+padding:0;
+
+margin-top:40px;
+
+}
+
+.menu-nav li{
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:18px 0;
+
+font-size:18px;
+
+cursor:pointer;
+
+color:#4d382d;
+
+border-bottom:
+
+1px dashed rgba(0,0,0,.08);
+
+transition:.35s;
+
+}
+
+.menu-nav li::after{
+
+content:"→";
+
+opacity:0;
+
+transition:.3s;
+
+}
+.menu-nav li:hover{
+
+padding-left:14px;
+
+color:#7b8f65;
+
+}
+.menu-nav li:hover::after{
+
+opacity:1;
+
+}
+.book-cover{
+
+position:absolute;
+
+inset:0;
+
+z-index:100;
+
+transform-origin:left center;
+
+transition:1.5s cubic-bezier(.25,.8,.25,1);
+
+border-radius:12px;
+
+background:
+linear-gradient(135deg,#5b3826,#3b2419);
+
+box-shadow:
+0 35px 80px rgba(0,0,0,.45);
+
+overflow:hidden;
+
+backface-visibility:hidden;
+
+}
+.book-cover::before{
+
+content:"";
+
+position:absolute;
+
+inset:18px;
+
+border:2px solid rgba(210,180,120,.35);
+
+border-radius:10px;
+
+pointer-events:none;
+
+}
+.book-cover::after{
+
+content:"";
+
+position:absolute;
+
+left:28px;
+
+top:0;
+
+width:18px;
+
+height:100%;
+
+background:
+
+linear-gradient(to right,
+
+#2b1a13,
+
+#4d3023,
+
+#2d1d15);
+
+}
+.cover-border{
+
+height:100%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+color:#e7d3a5;
+
+text-align:center;
+
+padding:60px;
+
+}
+.cover-logo{
+
+font-size:70px;
+
+margin-bottom:30px;
+
+color:#d7b56d;
+
+}
+.cover-border h1{
+
+font-family:"Playfair Display",serif;
+
+font-size:58px;
+
+margin-bottom:12px;
+
+letter-spacing:2px;
+
+text-shadow:
+
+0 2px 2px rgba(0,0,0,.3);
+
+}
+.cover-border p{
+
+letter-spacing:6px;
+
+text-transform:uppercase;
+
+font-size:14px;
+
+margin:15px 0;
+
+opacity:.9;
+
+}
+.cover-border span{
+
+margin-top:50px;
+
+font-size:15px;
+
+opacity:.7;
+
+font-style:italic;
+
+}
+.book.open .book-cover{
+
+transform:
+
+rotateY(-165deg);
+
+}
+.left-page{
+
+border-right:1px solid rgba(0,0,0,.08);
+
+}
+
+.right-page{
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+}
+.paper{
+
+position:relative;
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#f8f1e5 0%,
+
+#f4ead8 100%
+
+);
+
+overflow:hidden;
+
+}
+.paper::before{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+opacity:.12;
+
+background:
+
+radial-gradient(circle at 15% 25%,#c7b48a 1px,transparent 2px),
+
+radial-gradient(circle at 70% 60%,#c7b48a 1px,transparent 2px),
+
+radial-gradient(circle at 40% 80%,#c7b48a 1px,transparent 2px),
+
+radial-gradient(circle at 90% 30%,#c7b48a 1px,transparent 2px);
+
+background-size:80px 80px;
+
+pointer-events:none;
+
+}
+.paper::after{
+
+content:"";
+
+position:absolute;
+
+left:0;
+
+right:0;
+
+top:0;
+
+height:8px;
+
+background:
+
+linear-gradient(
+
+rgba(255,255,255,.45),
+
+transparent
+
+);
+
+pointer-events:none;
+
+}
+.left-page::after,
+
+.right-page::after{
+
+position:absolute;
+
+bottom:22px;
+
+font-family:"Playfair Display",serif;
+
+color:#9b8b72;
+
+font-size:14px;
+
+}
+.left-page::after{
+
+content:"02";
+
+left:40px;
+
+}
+.right-page::after{
+
+content:"03";
+
+right:40px;
+
+}
+.handwritten{
+
+font-family:"Caveat",cursive;
+
+font-size:28px;
+
+color:#78644b;
+
+transform:rotate(-4deg);
+
+margin-bottom:35px;
+
+opacity:.85;
+
+}
+#pageContent{
+
+height:100%;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+padding:20px;
+
+}
+#pageContent h2{
+
+font-family:"Playfair Display",serif;
+
+font-size:54px;
+
+margin-bottom:30px;
+
+color:#47372d;
+
+}
+.turning #pageContent{
+
+animation:pageTurn .6s;
+
+}
+
+@keyframes pageTurn{
+
+0%{
+
+opacity:1;
+
+transform:
+
+rotateY(0deg);
+
+}
+
+50%{
+
+opacity:.15;
+
+transform:
+
+rotateY(-90deg);
+
+}
+
+100%{
+
+opacity:1;
+
+transform:
+
+rotateY(0deg);
+
+}
+
+}
+
+@keyframes fadePage{
+
+from{
+
+opacity:0;
+
+}
+
+to{
+
+opacity:1;
+
+}
+}
+/*==============================
+MENU PAGES
+==============================*/
+
+.menu-page{
+
+    padding:65px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    height:100%;
+
+}
+
+.menu-label{
+
+    text-transform:uppercase;
+
+    letter-spacing:4px;
+
+    color:#9b7d60;
+
+    font-size:13px;
+
+}
+
+.menu-page h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:46px;
+
+    margin:12px 0 40px;
+
+    color:#4d382b;
+
+}
+
+.menu-items{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.menu-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    border-bottom:1px dashed rgba(0,0,0,.12);
+
+    padding-bottom:10px;
+
+    font-size:18px;
+
+    color:#4b382d;
+
+}
+
+.menu-item span:last-child{
+
+    font-family:"Playfair Display",serif;
+
+    color:#7a5d42;
+
+}
+
+.chef-note{
+
+    margin-top:auto;
+
+    font-style:italic;
+
+    color:#7c6b5a;
+
+    line-height:1.8;
+
+}

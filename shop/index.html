@@ -80,17 +80,17 @@ Sage & Steam
 
 <ul class="nav-links">
 
-<li><a href="#">Home</a></li>
+<li><a href="index.html">Home</a></li>
 
-<li><a href="#">About</a></li>
+<li><a href="about.html">About</a></li>
 
-<li><a href="#">Menu</a></li>
+<li><a href="menu.html">Menu</a></li>
 
-<li><a href="#">Gallery</a></li>
+<li><a href="gallery.html">Gallery</a></li>
 
-<li><a href="#">Reserve</a></li>
+<li><a href="reservation.html">Reserve</a></li>
 
-<li><a href="#">Contact</a></li>
+<li><a href="contact.html">Contact</a></li>
 
 </ul>
 
@@ -98,7 +98,7 @@ Sage & Steam
 
 <i class="bi bi-search"></i>
 
-<i class="bi bi-moon-stars"></i>
+<i class="bi bi-moon-stars dark-toggle" id="darkToggle"></i>
 
 </div>
 
@@ -148,13 +148,13 @@ Whether you're catching up with friends, working remotely, or simply taking a mo
 
 <div class="hero-buttons">
 
-<a href="#" class="btn-main">
+<a href="menu.html" class="btn-main">
 
 Explore Menu
 
 </a>
 
-<a href="#" class="btn-outline">
+<a href="reservation.html" class="btn-outline">
 
 Reserve Table
 
@@ -198,24 +198,30 @@ alt="Coffee Cup">
 </section>
 
 <!--==========================
-EXPERIENCE
+CRAFTED WITH INTENTION
 ===========================-->
 
-<section class="experience">
+<section class="crafted-section">
 
 <div class="container">
 
 <div class="section-title">
 
-<p>WHY CHOOSE US</p>
+<p>THE SAGE & STEAM EXPERIENCE</p>
 
-<h2>More Than Coffee.<br>It's A Daily Ritual.</h2>
+<h2>
+Crafted With Intention.
+<br>
+Served With Soul.
+</h2>
 
 </div>
 
-<div class="experience-grid">
 
-<div class="experience-card">
+<div class="crafted-grid">
+
+
+<div class="crafted-card">
 
 <div class="card-icon">
 
@@ -223,17 +229,20 @@ EXPERIENCE
 
 </div>
 
-<h3>Artisan Brewing</h3>
+<h3>
+Artisan Brewing
+</h3>
 
 <p>
-
-Every cup is handcrafted using carefully selected beans roasted to bring out rich aromas and unforgettable flavors.
-
+Every cup is carefully prepared using selected beans,
+balanced roasting, and handcrafted brewing techniques.
 </p>
 
 </div>
 
-<div class="experience-card">
+
+
+<div class="crafted-card">
 
 <div class="card-icon">
 
@@ -241,17 +250,20 @@ Every cup is handcrafted using carefully selected beans roasted to bring out ric
 
 </div>
 
-<h3>Sustainably Sourced</h3>
+<h3>
+Ethical Origins
+</h3>
 
 <p>
-
-We work closely with ethical coffee farms that care for both people and the planet.
-
+We work with responsible coffee farms that value
+quality, sustainability, and community.
 </p>
 
 </div>
 
-<div class="experience-card">
+
+
+<div class="crafted-card">
 
 <div class="card-icon">
 
@@ -259,35 +271,20 @@ We work closely with ethical coffee farms that care for both people and the plan
 
 </div>
 
-<h3>Fresh Bakery</h3>
+<h3>
+Freshly Made
+</h3>
 
 <p>
-
-Our pastries are baked every morning using seasonal ingredients and classic recipes.
-
+From morning pastries to seasonal creations,
+everything is prepared with care and attention.
 </p>
 
 </div>
 
-<div class="experience-card">
-
-<div class="card-icon">
-
-💻
 
 </div>
 
-<h3>Work & Relax</h3>
-
-<p>
-
-Comfortable seating, free Wi-Fi, quiet corners, and the perfect atmosphere to work or unwind.
-
-</p>
-
-</div>
-
-</div>
 
 </div>
 
@@ -343,40 +340,60 @@ finished with organic matcha dust.
 
 </div>
 
+
 <div class="drink-card">
 
-<div class="drink-image">
+    <span class="drink-badge">New</span>
 
-<img src="assets/images/drinks/mocha.jpg" alt="Mocha">
+    <div class="drink-image">
 
-<span class="badge">New</span>
+        <img src="assets/images/drinks/latte.jpg" alt="Hazelnut Mocha">
+
+    </div>
+
+    <div class="drink-info">
+
+        <div class="drink-rating">
+
+            ★★★★★ <span>4.9</span>
+
+        </div>
+
+        <h3>Hazelnut Mocha</h3>
+
+        <p>
+
+            Rich chocolate blended with freshly brewed espresso and roasted hazelnuts.
+
+        </p>
+
+        <div class="ingredients">
+
+            <span>Organic</span>
+
+            <span>Oat Milk</span>
+
+            <span>Matcha</span>
+
+        </div>
+
+        <div class="drink-bottom">
+
+            <h4>$6.50</h4>
+
+            <button class="favorite-btn">
+
+                <i class="bi bi-heart"></i>
+
+            </button>
+
+        </div>
+
+
+
+    </div>
 
 </div>
-
-<div class="drink-info">
-
-<h3>Hazelnut Mocha</h3>
-
-<p>
-Rich chocolate blended with freshly brewed espresso and roasted hazelnuts.
-</p>
-
-<div class="drink-bottom">
-
-<span>$6.50</span>
-
-<button>
-
-<i class="bi bi-heart"></i>
-
-</button>
-
-</div>
-
-</div>
-
-</div>
-
 <div class="drink-card">
 
     <span class="drink-badge">Best Seller</span>
@@ -426,11 +443,7 @@ Rich chocolate blended with freshly brewed espresso and roasted hazelnuts.
 
         </div>
 
-        <button class="order-btn">
 
-            Add to Order
-
-        </button>
 
     </div>
 
@@ -536,82 +549,153 @@ Learn More
 COFFEE JOURNEY
 ===========================-->
 
-<section class="journey">
+<section class="coffee-path">
 
-    <div class="container">
+<div class="container">
 
-        <div class="section-title">
 
-            <p>FROM FARM TO CUP</p>
+<div class="section-title">
 
-            <h2>Every Cup Has A Story.</h2>
+<p>OUR CRAFT</p>
 
-            <span class="section-line"></span>
+<h2>
+The Journey Behind Every Cup
+</h2>
 
-        </div>
+<p class="path-intro">
+Every cup follows a story — from the soil where it grows
+to the moment it reaches your hands.
+</p>
 
-        <div class="timeline">
+</div>
 
-            <div class="timeline-item">
 
-                <div class="timeline-icon">
-                    🌱
-                </div>
 
-                <h3>Ethically Grown</h3>
+<div class="vine-container">
 
-                <p>
-                    Our beans begin their journey on sustainable farms where every harvest supports local communities.
-                </p>
 
-            </div>
+<!-- TOP BRANCH -->
 
-            <div class="timeline-item">
+<div class="vine-line top-vine"></div>
 
-                <div class="timeline-icon">
-                    🔥
-                </div>
 
-                <h3>Small Batch Roasted</h3>
+<!-- SOURCED -->
 
-                <p>
-                    Roasted in carefully controlled batches to unlock deep aromas and balanced flavors.
-                </p>
+<div class="vine-point sourced">
 
-            </div>
+<div class="coffee-bean">
+</div>
 
-            <div class="timeline-item">
+<div class="leaf"></div>
 
-                <div class="timeline-icon">
-                    ☕
 
-                </div>
+<div class="step-box">
 
-                <h3>Handcrafted Daily</h3>
+<span>01</span>
 
-                <p>
-                    Every drink is prepared by skilled baristas using precision brewing techniques.
-                </p>
+<h3>Sourced</h3>
 
-            </div>
+<p>
+Carefully selected beans from
+responsible coffee farms.
+</p>
 
-            <div class="timeline-item">
+</div>
 
-                <div class="timeline-icon">
-                    ❤️
-                </div>
+</div>
 
-                <h3>Shared With You</h3>
 
-                <p>
-                    Every visit becomes part of a relaxing experience filled with warmth, conversation, and exceptional coffee.
-                </p>
 
-            </div>
 
-        </div>
+<!-- ROASTED -->
 
-    </div>
+<div class="vine-point roasted">
+
+<div class="coffee-bean">
+</div>
+
+<div class="leaf"></div>
+
+
+<div class="step-box">
+
+<span>02</span>
+
+<h3>Roasted</h3>
+
+<p>
+Slow roasting creates depth,
+balance, and character.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+<!-- MIDDLE -->
+
+<div class="middle-vine"></div>
+
+
+<!-- BREWED -->
+
+<div class="vine-point brewed">
+
+
+<div class="coffee-bean"></div>
+
+
+<div class="step-box">
+
+<span>03</span>
+
+<h3>Brewed</h3>
+
+<p>
+Handcrafted by baristas
+with precision and care.
+</p>
+
+</div>
+
+</div>
+
+
+
+
+
+<!-- END -->
+<div class="bottom-vine"></div>
+<div class="vine-point enjoyed">
+
+
+<div class="coffee-bean"></div>
+
+
+<div class="step-box">
+
+<span>04</span>
+
+<h3>Enjoyed</h3>
+
+<p>
+A final sip becomes
+a lasting memory.
+</p>
+
+</div>
+
+
+</div>
+
+
+
+</div>
+
+</div>
 
 </section>
 <!--==========================
@@ -1036,15 +1120,15 @@ RESERVATION CTA
 
             <ul>
 
-                <li><a href="#">Home</a></li>
+                <li><a href="index.html">Home</a></li>
 
-                <li><a href="#">Menu</a></li>
+                <li><a href="menu.html">Menu</a></li>
 
-                <li><a href="#">Gallery</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
 
-                <li><a href="#">Reserve</a></li>
+                <li><a href="reservation.html">Reserve</a></li>
 
-                <li><a href="#">Contact</a></li>
+                <li><a href="contact.html">Contact</a></li>
 
             </ul>
 
@@ -1101,6 +1185,8 @@ RESERVATION CTA
 </footer>
 
 <script src="js/scripts.js"></script>
+
+
 <button id="topButton">
 
 <i class="bi bi-arrow-up"></i>

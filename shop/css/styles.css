@@ -1050,6 +1050,18 @@ COFFEE JOURNEY
     position:relative;
 background:#F8F6F1;
 }
+.timeline-home{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,4fr);
+
+    gap:35px;
+
+    margin-top:700px;
+
+    position:relative;
+}
 
 .timeline{
 
@@ -1457,6 +1469,7 @@ font-weight:700;
 cursor:pointer;
 
 }
+
 /*====================================
 PREMIUM FOOTER
 ====================================*/
@@ -1630,83 +1643,7 @@ color:#496853;
 
 }
 
-.footer-newsletter{
 
-padding:60px 0;
-
-text-align:center;
-
-}
-
-.footer-newsletter h3{
-
-font-size:34px;
-
-margin-bottom:15px;
-
-font-family:'Playfair Display',serif;
-
-}
-
-.footer-newsletter p{
-
-opacity:.85;
-
-margin-bottom:35px;
-
-}
-
-.footer-newsletter form{
-
-display:flex;
-
-justify-content:center;
-
-gap:15px;
-
-flex-wrap:wrap;
-
-}
-
-.footer-newsletter input{
-
-width:420px;
-
-padding:18px 25px;
-
-border:none;
-
-border-radius:50px;
-
-outline:none;
-
-font-size:16px;
-
-}
-
-.footer-newsletter button{
-
-padding:18px 34px;
-
-border:none;
-
-border-radius:50px;
-
-background:#c7ddc3;
-
-color:#35523f;
-
-font-weight:600;
-
-transition:.35s;
-
-}
-
-.footer-newsletter button:hover{
-
-transform:translateY(-4px);
-
-}
 
 .footer-bottom{
 
@@ -1784,7 +1721,7 @@ position:fixed;
 
 inset:0;
 
-background:#FAF8F5;
+background:#ccba9f;
 
 display:flex;
 
@@ -2033,24 +1970,7 @@ color:white;
 color:#d7d7d7;
 
 }
-/*==============================progress bar==============================*/
-#progressBar{
 
-position:fixed;
-
-top:0;
-
-left:0;
-
-height:5px;
-
-background:var(--forest);
-
-width:0;
-
-z-index:999999;
-
-}
 /*==============================back to top button==============================*/
 #topButton{
 
@@ -2187,151 +2107,7 @@ grid-template-columns:1fr;
 }
 
 }
-/*======================================
-RESERVATION
-=======================================*/
-
-.reservation{
-
-    padding:120px 0;
-
-}
-
-.reservation-card{
-
-    display:grid;
-
-    grid-template-columns:1fr 1fr;
-
-    gap:60px;
-
-    align-items:center;
-
-    background:rgba(255,255,255,.55);
-
-    backdrop-filter:blur(18px);
-
-    border-radius:35px;
-
-    overflow:hidden;
-
-    box-shadow:
-
-    0 25px 60px rgba(0,0,0,.08);
-
-}
-
-.reservation-image img{
-
-    width:100%;
-
-    height:100%;
-
-    min-height:620px;
-
-    object-fit:cover;
-
-}
-
-.reservation-content{
-
-    padding:70px;
-
-}
-
-.reservation-tag{
-
-    color:#7E9F88;
-
-    letter-spacing:2px;
-
-    text-transform:uppercase;
-
-    font-weight:600;
-
-}
-
-.reservation-content h2{
-
-    margin:20px 0;
-
-    font-size:3rem;
-
-    color:#355240;
-
-    line-height:1.2;
-
-}
-
-.reservation-content p{
-
-    color:#666;
-
-    line-height:1.9;
-
-    margin-bottom:40px;
-
-}
-
-.reservation-features{
-
-    display:grid;
-
-    grid-template-columns:repeat(2,1fr);
-
-    gap:18px;
-
-    margin-bottom:45px;
-
-}
-
-.reservation-features div{
-
-    background:white;
-
-    padding:18px;
-
-    border-radius:18px;
-
-    font-weight:500;
-
-}
-
-.reservation-features i{
-
-    color:#7E9F88;
-
-    margin-right:10px;
-
-}
-
-@media(max-width:992px){
-
-.reservation-card{
-
-grid-template-columns:1fr;
-
-}
-
-.reservation-image img{
-
-min-height:350px;
-
-}
-
-.reservation-content{
-
-padding:40px;
-
-}
-
-.reservation-content h2{
-
-font-size:2.2rem;
-
-}
-
-}
+/*about page suru*/
 /*================================
 ABOUT HERO
 ================================*/
@@ -2340,7 +2116,7 @@ ABOUT HERO
 
 position:relative;
 
-min-height:95vh;
+min-height:100vh;
 
 display:flex;
 
@@ -2446,7 +2222,7 @@ flex-wrap:wrap;
 
 position:absolute;
 
-bottom:35px;
+bottom:-100px;
 
 left:50%;
 
@@ -2578,64 +2354,167 @@ font-size:50px;
 }
 
 }
-/*==========================
-TEAM
-==========================*/
+/*================================
+TEAM COLLAGE
+================================*/
 
 .team{
-padding:120px 0;
+
+    padding:140px 0;
+    background:#f8f6f1;
+    overflow:hidden;
+
 }
 
-.team-grid{
-display:grid;
-grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
-gap:35px;
-margin-top:60px;
+.team-collage{
+
+    position:relative;
+    height:980px;
+    max-width:1200px;
+    margin:80px auto 0;
+
 }
 
-.team-card{
-background:white;
-border-radius:28px;
-padding:30px;
-text-align:center;
-box-shadow:0 20px 45px rgba(0,0,0,.08);
-transition:.4s;
+.team-photo{
+
+    position:absolute;
+
+    width:300px;
+
+    background:white;
+
+    padding:14px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.12);
+
+    transition:.45s ease;
+
 }
 
-.team-card:hover{
-transform:translateY(-12px);
+
+.team-photo img{
+
+    width:100%;
+    height:340px;
+    object-fit:cover;
+
+    transition:.6s;
+
 }
 
-.team-card img{
-width:140px;
-height:140px;
-border-radius:50%;
-object-fit:cover;
-margin-bottom:20px;
+
+.team-photo figcaption{
+
+    padding:20px 10px 10px;
+
 }
 
-.team-card h3{
-font-family:"Playfair Display",serif;
-margin-bottom:8px;
+
+.team-photo h3{
+
+    font-family:"Playfair Display",serif;
+    color:#382217;
+    margin-bottom:6px;
+
 }
 
-.team-card span{
-display:block;
-color:#8b6b52;
-font-weight:600;
-margin-bottom:15px;
+
+.team-photo span{
+
+    color:#cda85d;
+    letter-spacing:2px;
+    font-size:13px;
+    text-transform:uppercase;
+
 }
 
-.team-card p{
-color:#666;
-line-height:1.7;
+
+.team-photo p{
+
+    margin-top:15px;
+    line-height:1.8;
+    color:#666;
+    font-size:14px;
+
+}
+
+
+
+/* POSITIONS */
+
+.team1{
+
+    top:20px;
+    left:40px;
+
+    transform:rotate(-5deg);
+
+}
+
+
+.team2{
+
+    top:40px;
+    right:60px;
+
+    transform:rotate(4deg);
+
+}
+
+
+.team3{
+
+    top:340px;
+    left:50%;
+    transform:translateX(-50%) rotate(-2deg);
+
+}
+
+
+.team4{
+
+    top:420px;
+    left:90px;
+
+    transform:rotate(5deg);
+
+}
+
+
+.team5{
+
+    top:620px;
+    left:54%;
+
+    transform:rotate(-4deg);
+
+}
+/* HOVER */
+
+.team-photo:hover{
+
+    transform:translateY(-12px) rotate(0deg) scale(1.03);
+
+    z-index:20;
+
+    box-shadow:
+    0 35px 80px rgba(0,0,0,.18);
+
+}
+
+
+.team-photo:hover img{
+
+    transform:scale(1.08);
+
 }
 /*=====================================
 COFFEE JOURNEY
 ======================================*/
 
 .coffee-journey{
-padding:130px 0;
+padding:150px 0;
 position:relative;
 }
 
@@ -3247,5 +3126,1234 @@ left:35px;
 width:100%;
 
 }
+
+}
+/* =====================================================
+   CONTACT PAGE
+===================================================== */
+
+
+.contact-intro{
+
+    padding:150px 8% 100px;
+
+    background:#f7f1e7;
+
+    text-align:center;
+
+}
+
+
+
+.contact-intro-content{
+
+    max-width:850px;
+
+    margin:auto;
+
+}
+
+
+
+.contact-intro span,
+.section-label{
+
+    color:#b58a57;
+
+    letter-spacing:5px;
+
+    font-size:.8rem;
+
+}
+
+
+
+.contact-intro h1{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:4rem;
+
+    color:#3b2920;
+
+    margin:25px 0;
+
+}
+
+
+
+.contact-intro p{
+
+    color:#77685b;
+
+    line-height:2;
+
+    font-size:1.1rem;
+
+}
+
+
+
+
+/* CONTACT MAIN */
+
+
+.contact-section{
+
+    background:#fffdf9;
+
+    padding:120px 8%;
+
+}
+
+
+
+.contact-container{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:2fr 2fr;
+
+    gap:80px;
+
+}
+
+
+
+
+.contact-info h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:3rem;
+
+    color:#3b2920;
+
+    margin:20px 0;
+
+}
+
+
+
+.contact-info>p{
+
+    color:#77685b;
+
+    line-height:2;
+
+    margin-bottom:45px;
+
+}
+
+
+
+
+
+.info-item{
+
+    display:flex;
+
+    gap:25px;
+
+    margin-bottom:35px;
+
+}
+
+
+
+.info-item i{
+
+    font-size:1.5rem;
+
+    color:#b58a57;
+
+}
+
+
+
+.info-item h3{
+
+    font-family:"Playfair Display",serif;
+
+    color:#3b2920;
+
+    margin-bottom:8px;
+
+}
+
+
+
+.info-item p{
+
+    color:#77685b;
+
+}
+
+
+
+
+
+/* FORM */
+
+
+.contact-form-card{
+
+    background:#f3eadf;
+
+    padding:55px;
+
+    border-radius:35px;
+
+    box-shadow:
+    0 25px 60px rgba(0,0,0,.12);
+
+}
+
+
+
+.contact-form-card h2{
+
+    font-family:"Playfair Display",serif;
+
+    color:#3b2920;
+
+    font-size:2.5rem;
+
+}
+
+
+
+.contact-form-card p{
+
+    color:#77685b;
+
+    line-height:1.8;
+
+}
+
+
+
+
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-top:25px;
+
+}
+
+
+
+.input-group label{
+
+    color:#3b2920;
+
+    margin-bottom:10px;
+
+}
+
+
+
+.input-group input,
+.input-group textarea{
+
+    border:none;
+
+    padding:15px 20px;
+
+    border-radius:15px;
+
+    background:white;
+
+    font-family:"Poppins",sans-serif;
+
+    outline:none;
+
+}
+
+
+
+.contact-form-card button{
+
+    margin-top:35px;
+
+    border:none;
+
+    background:#3b2920;
+
+    color:white;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    transition:.3s;
+
+}
+
+
+
+.contact-form-card button:hover{
+
+    background:#b58a57;
+
+}
+
+
+
+
+
+
+/* LOCATION */
+
+
+.location-section{
+
+    padding:100px 8%;
+
+    background:#f7f1e7;
+
+}
+
+
+
+.location-card{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    overflow:hidden;
+
+    border-radius:35px;
+
+}
+
+
+
+.location-image{
+
+    background:
+
+    url("../assets/img/contact/location.jpg")
+
+    center/cover;
+
+    min-height:450px;
+
+}
+
+
+
+.location-content{
+
+    background:#382217;
+
+    color:white;
+
+    padding:70px;
+
+}
+
+
+
+.location-content span{
+
+    color:#cda85d;
+
+    letter-spacing:4px;
+
+}
+
+
+
+.location-content h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:3rem;
+
+    margin:25px 0;
+
+}
+
+
+
+.location-content p{
+
+    line-height:2;
+
+    opacity:.85;
+
+}
+
+
+
+.location-content a{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 35px;
+
+    background:#cda85d;
+
+    color:white;
+
+    border-radius:50px;
+
+    text-decoration:none;
+
+}
+
+
+
+
+
+/* FINAL BANNER */
+
+
+.contact-banner{
+
+    height:450px;
+
+    background:
+
+    linear-gradient(
+    rgba(20,12,8,.6),
+    rgba(20,12,8,.75)
+    ),
+    url("../assets/img/contact/banner.jpg")
+
+    center/cover;
+
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+    color:white;
+
+}
+
+
+
+.contact-banner h2{
+
+    font-family:"Playfair Display",serif;
+
+    font-size:3.5rem;
+
+}
+
+
+
+.contact-banner p{
+
+    margin:20px 0 35px;
+
+}
+
+
+
+.contact-banner a{
+
+    background:#cda85d;
+
+    padding:16px 40px;
+
+    border-radius:50px;
+
+    color:white;
+
+    text-decoration:none;
+
+}
+
+
+/*================================
+CRAFTED WITH INTENTION
+================================*/
+
+.crafted-section{
+
+padding:120px 0;
+
+background:#F8F6F1;
+
+}
+
+
+.crafted-grid{
+
+display:grid;
+
+grid-template-columns:repeat(3,1fr);
+
+gap:35px;
+
+}
+
+
+.crafted-card{
+
+background:#ffffff;
+
+padding:45px 35px;
+
+border-radius:30px;
+
+text-align:center;
+
+box-shadow:
+0 20px 45px rgba(0,0,0,.06);
+
+transition:.45s ease;
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+
+.crafted-card::before{
+
+content:"";
+
+position:absolute;
+
+width:120px;
+
+height:120px;
+
+background:#edf5ea;
+
+border-radius:50%;
+
+top:-60px;
+
+right:-60px;
+
+opacity:.7;
+
+}
+
+
+.crafted-card:hover{
+
+transform:translateY(-12px);
+
+box-shadow:
+0 30px 60px rgba(0,0,0,.12);
+
+}
+
+
+
+.card-icon{
+
+width:75px;
+
+height:75px;
+
+margin:0 auto 25px;
+
+display:flex;
+
+align-items:center;
+
+justify-content:center;
+
+font-size:34px;
+
+background:#F4EFE7;
+
+border-radius:50%;
+
+position:relative;
+
+z-index:2;
+
+}
+
+
+
+.crafted-card h3{
+
+font-family:'Playfair Display',serif;
+
+font-size:28px;
+
+color:#355C4B;
+
+margin-bottom:15px;
+
+}
+
+
+
+.crafted-card p{
+
+color:#666;
+
+line-height:1.9;
+
+font-size:15px;
+
+}
+
+
+
+@media(max-width:992px){
+
+.crafted-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+/*================================
+ORGANIC COFFEE VINE PATH
+================================*/
+
+
+.coffee-path{
+
+padding:140px 100px;
+padding-bottom: 280px;
+background:#f8f6f1;
+
+}
+
+
+
+.vine-container{
+
+height:900px;
+
+position:relative;
+
+max-width:1100px;
+
+margin:80px auto 0;
+
+}
+
+
+
+/* MAIN VINE */
+
+
+/* TOP BRANCH */
+
+.top-vine{
+
+position:absolute;
+
+top:120px;
+
+left:180px;
+
+width:600px;
+
+height:120px;
+
+border-top:3px solid #6d8b68;
+
+border-radius:50%;
+
+}
+
+
+
+/* DROP TO BREW */
+
+.middle-vine{
+
+position:absolute;
+
+top:200px;
+
+left:550px;
+
+height:350px;
+
+border-left:3px solid #6d8b68;
+
+border-radius:50%;
+
+}
+
+
+
+/* FINAL TRAIL */
+
+.bottom-vine{
+
+position:absolute;
+
+top:700px;
+
+left:570px;
+
+width:230px;
+
+height:220px;
+
+border-right:3px solid #6d8b68;
+
+border-bottom:3px solid #6d8b68;
+
+border-radius:0 0 120px 0;
+
+transform:rotate(-50deg);
+
+}
+
+
+
+.vine-line::before,
+.vine-line::after{
+
+content:"";
+
+position:absolute;
+
+width:18px;
+
+height:18px;
+
+background:#6d8b68;
+
+border-radius:50%;
+
+top:-10px;
+
+}
+
+
+.vine-line::before{
+
+left:0;
+
+}
+
+
+.vine-line::after{
+
+right:0;
+
+}
+
+
+
+/* POINTS */
+
+
+.vine-point{
+
+position:absolute;
+
+}
+
+
+
+.sourced{
+
+top:75px;
+
+left:80px;
+
+}
+
+
+
+.roasted{
+
+top:75px;
+
+right:80px;
+
+}
+
+
+
+.brewed{
+
+top:430px;
+
+left:400px;
+
+}
+
+
+
+.enjoyed{
+
+top:790px;
+
+right:185px;
+
+}
+
+
+
+
+/* BEANS */
+
+
+.coffee-bean{
+
+width:55px;
+
+height:70px;
+
+background:#5c3928;
+
+border-radius:50% 45% 50% 45%;
+
+position:relative;
+
+margin:auto;
+
+box-shadow:
+0 15px 30px rgba(0,0,0,.2);
+
+}
+
+
+
+.coffee-bean::after{
+
+content:"";
+
+position:absolute;
+
+height:45px;
+
+width:3px;
+
+background:#cda85d;
+
+left:50%;
+
+top:12px;
+
+transform:rotate(35deg);
+
+}
+
+
+
+
+
+/* LEAVES */
+
+
+.leaf{
+
+position:absolute;
+
+width:40px;
+
+height:22px;
+
+background:#6d8b68;
+
+border-radius:100% 0;
+
+top:-20px;
+
+right:-25px;
+
+transform:rotate(-30deg);
+
+}
+
+
+
+/* CARDS */
+
+
+.step-box{
+
+background:white;
+
+width:260px;
+
+padding:35px;
+
+margin-top:35px;
+
+border-radius:18px;
+
+box-shadow:
+0 20px 50px rgba(0,0,0,.08);
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+
+
+.step-box:hover{
+
+transform:translateY(-12px);
+
+box-shadow:
+0 30px 60px rgba(0,0,0,.15);
+
+}
+
+
+
+.step-box span{
+
+color:#cda85d;
+
+letter-spacing:3px;
+
+}
+
+
+
+.step-box h3{
+
+font-family:"Playfair Display",serif;
+
+font-size:28px;
+
+color:#382217;
+
+margin:15px 0;
+
+}
+
+
+
+.step-box p{
+
+font-size:14px;
+
+color:#6f6258;
+
+line-height:1.8;
+
+}
+/*================================
+RESERVATION SECTION
+================================*/
+
+
+.reservation{
+
+padding:140px 0;
+
+background:#f8f6f1;
+
+}
+
+
+
+/* MAIN CARD */
+
+.reservation-card{
+
+display:grid;
+
+grid-template-columns:1fr 1fr;
+
+background:#ffffff;
+
+border-radius:35px;
+
+overflow:hidden;
+
+box-shadow:
+
+0 30px 80px rgba(56,34,23,.12);
+
+}
+
+
+
+/* IMAGE */
+
+.reservation-image{
+
+height:650px;
+
+overflow:hidden;
+
+}
+
+
+
+.reservation-image img{
+
+width:100%;
+
+height:100%;
+
+object-fit:cover;
+
+transition:.8s ease;
+
+}
+
+
+
+.reservation-card:hover .reservation-image img{
+
+transform:scale(1.06);
+
+}
+
+
+
+/* CONTENT */
+
+.reservation-content{
+
+padding:80px 70px;
+
+display:flex;
+
+flex-direction:column;
+
+justify-content:center;
+
+}
+
+
+
+.reservation-tag{
+
+font-size:13px;
+
+letter-spacing:4px;
+
+text-transform:uppercase;
+
+color:#6d8b68;
+
+margin-bottom:25px;
+
+}
+
+
+
+
+.reservation-content h2{
+
+font-family:"Playfair Display",serif;
+
+font-size:48px;
+
+line-height:1.2;
+
+color:#382217;
+
+margin-bottom:25px;
+
+}
+
+
+
+.reservation-content p{
+
+font-size:16px;
+
+line-height:1.9;
+
+color:#6f6258;
+
+margin-bottom:35px;
+
+}
+
+
+
+/* FEATURES */
+
+.reservation-features{
+
+display:grid;
+
+grid-template-columns:3fr 2fr;
+
+gap:20px;
+
+margin-bottom:40px;
+
+}
+
+
+
+.reservation-features div{
+
+display:flex;
+
+align-items:center;
+
+gap:12px;
+
+font-size:14px;
+
+color:#4b3629;
+
+}
+
+
+
+.reservation-features i{
+
+font-size:22px;
+
+color:#cda85d;
+
+}
+
+
+
+
+
+/* BUTTON */
+
+.btn-main{
+
+display:inline-flex;
+
+align-items:center;
+
+justify-content:center;
+
+width:max-content;
+
+padding:16px 38px;
+
+background:#382217;
+
+color:#f7f1e7;
+
+text-decoration:none;
+
+letter-spacing:1px;
+
+border-radius:50px;
+
+transition:.4s ease;
+
+}
+
+
+
+.btn-main:hover{
+
+background:#cda85d;
+
+color:#382217;
+
+transform:translateY(-5px);
+
+}
+
+
+
+
+
+/* DECORATIVE DETAIL */
+
+.reservation-content::before{
+
+content:"";
+
+position:absolute;
+
+}
+
+
+
+.reservation-card{
+
+position:relative;
+
+}
+
+
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+
+.reservation-card{
+
+grid-template-columns:1fr;
+
+}
+
+
+.reservation-image{
+
+height:450px;
+
+}
+
+
+.reservation-content{
+
+padding:55px 35px;
+
+}
+
+
+.reservation-content h2{
+
+font-size:38px;
+
+}
+
+
+}
+
+
+
+@media(max-width:576px){
+
+
+.reservation-features{
+
+grid-template-columns:1fr;
+
+}
+
+
+.reservation-content h2{
+
+font-size:32px;
+
+}
+
 
 }
